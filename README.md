@@ -3,6 +3,8 @@
 Analysis of real NHS England A&E attendance and performance data.
 Period: December 2024 – March 2025
 
+![NHS A&E Dashboard](nhs_ae_dashboard.png)
+
 ## What this project does
 - Loads and combines 4 months of real NHS England CSV data
 - Cleans and aggregates hospital-level data to England totals
@@ -20,3 +22,5 @@ Python · pandas · numpy · matplotlib · Google Colab
 ## Data source
 NHS England — A&E Attendances and Emergency Admissions
 https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/
+
+
